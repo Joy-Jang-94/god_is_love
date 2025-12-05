@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026년 말씀카드 뽑기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 별빛 배경 -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <!-- 첫 화면: 메뉴 선택 -->
+    <div id="menuScreen" class="screen active">
+        <div class="container">
+            <header>
+                <h1>GOD IS LOVE</h1>
+                <p class="subtitle">우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님께서 우리에게 대한 자기의 사랑을 확증하셨느니라(롬 5:8)</p>
+            </header>
+            
+            <div class="menu-grid">
+                <div class="menu-card" id="wordCardMenu">
+                    <div class="menu-icon">📖</div>
+                    <h2>2026년 말씀카드</h2>
+                    <p>나에게 주신 말씀을 확인해보세요</p>
+                </div>
+                
+                <div class="menu-card" id="mbtiMenu">
+                    <div class="menu-icon">🔍</div>
+                    <h2>닮은꼴 찾기</h2>
+                    <p>나와 닮은 성경인물을 찾아보세요</p>
+                </div>
+                
+                <div class="menu-card" id="quizMenu">
+                    <div class="menu-icon">❓</div>
+                    <h2>성경퀴즈</h2>
+                    <p>나의 성경 지식을 확인해보세요</p>
+                </div>
+                
+                <div class="menu-card" id="meditationMenu">
+                    <div class="menu-icon">🌱</div>
+                    <h2>하루묵상</h2>
+                    <p>오늘의 말씀으로 하루를 시작하세요</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 말씀카드 화면 -->
+    <div id="wordCardScreen" class="screen">
+        <div class="container">
+            <header>
+                <h1>2026년 나에게 주신 말씀은?</h1>
+                <p class="subtitle">기도하는 마음으로 버튼을 클릭해주세요.</p>
+            </header>
+            
+            <div class="card-area">
+                <!-- 카드가 여기에 표시됩니다 -->
+            </div>
+            
+            <div class="button-area">
+                <button id="drawCardBtn" class="draw-btn">카드 뽑기</button>
+                <button id="backToMenuBtn1" class="back-btn">홈으로</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 성경인물 MBTI 화면 -->
+    <div id="mbtiScreen" class="screen">
+        <div class="container">
+            <header>
+                <h1>닮은꼴 찾기</h1>
+                <p class="subtitle">나라면 어떻게 했을까?</p>
+            </header>
+            
+            <div class="content-area" id="mbtiContent">
+                <!-- MBTI 테스트 내용이 여기에 동적으로 표시됩니다 -->
+            </div>
+            
+            <div class="button-area" id="mbtiButtonArea">
+                <button id="backToMenuBtn2" class="back-btn">홈으로</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 성경퀴즈 화면 -->
+    <div id="quizScreen" class="screen">
+        <div class="container">
+            <header>
+                <h1>성경퀴즈</h1>
+                <p class="subtitle">성경 지식을 테스트해보세요</p>
+            </header>
+            
+            <div class="content-area" id="quizContent">
+                <!-- 퀴즈 내용이 여기에 동적으로 표시됩니다 -->
+            </div>
+            
+            <div class="button-area" id="quizButtonArea">
+                <button id="backToMenuBtn3" class="back-btn">홈으로</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 하루묵상 화면 -->
+    <div id="meditationScreen" class="screen">
+        <div class="container">
+            <header>
+                <h1>하루묵상</h1>
+                <p class="subtitle">오늘의 말씀으로 하루를 시작하세요</p>
+            </header>
+            
+            <div class="content-area" id="meditationContent">
+                <!-- 묵상 내용이 여기에 동적으로 표시됩니다 -->
+            </div>
+            
+            <div class="button-area">
+                <button id="backToMenuBtn4" class="back-btn">홈으로</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
